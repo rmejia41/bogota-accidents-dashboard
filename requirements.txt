@@ -1,0 +1,7 @@
+dash
+dash-bootstrap-components
+flask-caching
+pandas
+plotly
+openpyxl
+gunicorn
